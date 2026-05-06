@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FoodStore - Cart</title>
+  <link rel="stylesheet" href="src/styles/main.css" />
+  <link rel="stylesheet" href="src/styles/cart.css" />
+</head>
+<body>
+  <nav>
+    <div class="logo">🍽️ FoodStore</div>
+    <div class="nav-links">
+      <a href="home.html">Menu</a>
+      <a href="cart.html">🛒 Cart</a>
+    </div>
+  </nav>
+
+  <div class="page-container">
+    <h2>Your Cart</h2>
+    <p id="empty-msg" class="empty-msg">Your cart is empty! Go add some food 🍔</p>
+    <div id="cart-items"></div>
+
+    <div class="cart-summary">
+      <h2>Total: <span id="total">$0.00</span></h2>
+      <button id="checkout-btn" class="btn-primary">Proceed to Checkout</button>
+    </div>
+  </div>
+
+ <script src="dist/pages/cart.js" type="module"></script>
+</body>
+</html>

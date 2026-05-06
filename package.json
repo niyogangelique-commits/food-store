@@ -1,7 +1,7 @@
 {
   "name": "food-store",
   "version": "1.0.0",
-  "description": "",
+  "description": "Food restaurant e-commerce app built with TypeScript, HTML and CSS",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -12,5 +12,13 @@
   "type": "commonjs",
   "devDependencies": {
     "typescript": "^6.0.3"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/niyogangelique-commits/food-store.git"
+  },
+  "bugs": {
+    "url": "https://github.com/niyogangelique-commits/food-store/issues"
+  },
+  "homepage": "https://github.com/niyogangelique-commits/food-store#readme"
 }
